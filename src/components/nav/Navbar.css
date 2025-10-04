@@ -1,0 +1,17 @@
+.navigation-container{
+    background-color: #617cc3;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px;
+    >.logo{
+        color: #fff;
+    }
+    >.nav-menus button{
+        background-color: #fff;
+        font-weight: 600;
+        font-size: 14px;
+        padding: 7px 25px;
+        color: #13635b;
+    }
+}
